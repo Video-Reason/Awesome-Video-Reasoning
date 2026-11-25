@@ -8,6 +8,10 @@
 
 ### 2026
 
+**ViDecide: Teaching Video Diffusion Models to Reason and Plan Step by Step** | *Nov 2026*  
+Kaiwen Zhang, Yiming Gao, Zeqi Xiao, Xintao Wang, Pengfei Wan, Kun Gai, Xingang Pan  
+📄 [Paper](https://arxiv.org/abs/2611.26389) | 💻 [Project](https://kevin-thu.github.io/ViDecide/) | 💻 [Code](https://github.com/Kevin-thu/ViDecide)
+
 **FracGen: Learning How Objects Stretch and Tear with Physics-Informed Video Generation** | *Sep 2026*  
 Trong-Tung Nguyen, Jiahan Zhang, Anand Bhattad  
 📄 [Paper](https://arxiv.org/abs/2609.38152) | 💻 [Project](https://fracgen.github.io/)
