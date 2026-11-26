@@ -8,6 +8,10 @@
 
 ### 2026
 
+**Improving and Expanding Video Editing Capabilities Without Videos** | *Nov 2026*  
+Ji Xie, Yanhao Jia, Xiangpeng Yang, Martin Q. Ma, Sihan Xu, Erik Cambria, Louis-Philippe Morency  
+📄 [Paper](https://arxiv.org/abs/2611.34941) | 💻 [Project](https://i2v-transfer.github.io/) | 💻 [Code](https://github.com/HorizonWind2004/i2v-transfer)
+
 **ViDecide: Teaching Video Diffusion Models to Reason and Plan Step by Step** | *Nov 2026*  
 Kaiwen Zhang, Yiming Gao, Zeqi Xiao, Xintao Wang, Pengfei Wan, Kun Gai, Xingang Pan  
 📄 [Paper](https://arxiv.org/abs/2611.26389) | 💻 [Project](https://kevin-thu.github.io/ViDecide/) | 💻 [Code](https://github.com/Kevin-thu/ViDecide)
