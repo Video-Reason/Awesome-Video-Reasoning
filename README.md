@@ -16,6 +16,10 @@ Ji Xie, Yanhao Jia, Xiangpeng Yang, Martin Q. Ma, Sihan Xu, Erik Cambria, Louis-
 Kaiwen Zhang, Yiming Gao, Zeqi Xiao, Xintao Wang, Pengfei Wan, Kun Gai, Xingang Pan  
 📄 [Paper](https://arxiv.org/abs/2611.26389) | 💻 [Project](https://kevin-thu.github.io/ViDecide/) | 💻 [Code](https://github.com/Kevin-thu/ViDecide)
 
+**SyncVid: World-Equivariant Diffusion for Synchronized Video Generation** | *Oct 2026*  
+Farhad G. Zanjani, Animesh Karnewar, Fatih Porikli, Amirhossein Habibian  
+📄 [Paper](https://arxiv.org/abs/2610.31765) | 💻 [Project](https://qualcomm-ai-research.github.io/SyncVid-Webpage/)
+
 **FracGen: Learning How Objects Stretch and Tear with Physics-Informed Video Generation** | *Sep 2026*  
 Trong-Tung Nguyen, Jiahan Zhang, Anand Bhattad  
 📄 [Paper](https://arxiv.org/abs/2609.38152) | 💻 [Project](https://fracgen.github.io/)
