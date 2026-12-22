@@ -16,6 +16,10 @@ Ji Xie, Yanhao Jia, Xiangpeng Yang, Martin Q. Ma, Sihan Xu, Erik Cambria, Louis-
 Kaiwen Zhang, Yiming Gao, Zeqi Xiao, Xintao Wang, Pengfei Wan, Kun Gai, Xingang Pan  
 📄 [Paper](https://arxiv.org/abs/2611.26389) | 💻 [Project](https://kevin-thu.github.io/ViDecide/) | 💻 [Code](https://github.com/Kevin-thu/ViDecide)
 
+**Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model** | *Oct 2026*<br>
+Khai Loong Aw, Klemen Kotar, Baihan Zhang, Yifan Liu, Lilian Chen, Atlas Kazemian, Rahul Venkatesh, and Daniel Yamins<br>
+📄 [Paper](https://arxiv.org/abs/2610.32177) | 💻 [Project](https://neuroailab.github.io/psi-website/blog/psi-0-6.html) | 💻 [GitHub](https://github.com/neuroailab/psi-0.6)
+
 **SyncVid: World-Equivariant Diffusion for Synchronized Video Generation** | *Oct 2026*  
 Farhad G. Zanjani, Animesh Karnewar, Fatih Porikli, Amirhossein Habibian  
 📄 [Paper](https://arxiv.org/abs/2610.31765) | 💻 [Project](https://qualcomm-ai-research.github.io/SyncVid-Webpage/)
