@@ -100,6 +100,10 @@ Joowon Kim, Seungho Shin, Joonhyung Park, Eunho Yang
 Xiaotian Zhang, Jianhui Wei, Yuan Wang, Jie Tan, Yichen Li, Yan Zhang, Ziyi Chen, Daoan Zhang, Dezhi YU, Wei Xu, Songtao Jiang, Zuozhu Liu  
 📄 [Paper](https://arxiv.org/abs/2604.19193) | 💻 [Code](https://github.com/Monncyann/CLVG-Bench)
 
+**Zero-shot World Models Are Developmentally Efficient Learners** | *Apr 2026*<br>
+Khai Loong Aw, Klemen Kotar, Wanhee Lee, Seungwoo Kim, Khaled Jedoui, Rahul Venkatesh, Lilian Naing Chen, Michael C. Frank, and Daniel L. K. Yamins<br>
+📄 [Paper](https://arxiv.org/abs/2604.10333) | 💻 [Code](https://github.com/awwkl/ZWM)
+
 **VOID: Video Object and Interaction Deletion** | *Apr 2026*  
 Saman Motamed, William Harvey, Benjamin Klein, Luc Van Gool, Zhuoning Yuan, Ta-Ying Cheng  
 📄 [Paper](https://arxiv.org/abs/2604.02296)
